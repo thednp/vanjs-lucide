@@ -1,0 +1,18 @@
+import van from "vanjs-core";
+import { n as svgNamespace, t as LucideIcon } from "./LucideIcon-CVuPrl55.js";
+// src/icons/LifeBuoy.ts
+const LifeBuoy = (props = {}) => {
+	const { circle, path } = van.tags(svgNamespace);
+	return LucideIcon(props, circle({
+		cx: "12",
+		cy: "12",
+		r: "10"
+	}), path({ d: "m4.93 4.93 4.24 4.24" }), path({ d: "m14.83 9.17 4.24-4.24" }), path({ d: "m14.83 14.83 4.24 4.24" }), path({ d: "m9.17 14.83-4.24 4.24" }), circle({
+		cx: "12",
+		cy: "12",
+		r: "4"
+	}));
+};
+export { LifeBuoy };
+
+//# sourceMappingURL=LifeBuoy.js.map

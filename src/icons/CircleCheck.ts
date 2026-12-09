@@ -11,8 +11,8 @@ export const CircleCheck = (props: Partial<SVGProps> = {}) => {
     circle({
       cx: "12",
       cy: "12",
-      "r": "10",
+      r: "10",
     }),
-    path({ "d": "m9 12 2 2 4-4" }),
+    path({ d: "m9 12 2 2 4-4" }),
   );
 };

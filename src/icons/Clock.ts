@@ -11,8 +11,8 @@ export const Clock = (props: Partial<SVGProps> = {}) => {
     circle({
       cx: "12",
       cy: "12",
-      "r": "10",
+      r: "10",
     }),
-    path({ "d": "M12 6v6l4 2" }),
+    path({ d: "M12 6v6l4 2" }),
   );
 };

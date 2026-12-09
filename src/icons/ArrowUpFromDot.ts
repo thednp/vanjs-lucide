@@ -8,12 +8,12 @@ export const ArrowUpFromDot = (props: Partial<SVGProps> = {}) => {
 
   return LucideIcon(
     props,
-    path({ "d": "m5 9 7-7 7 7" }),
-    path({ "d": "M12 16V2" }),
+    path({ d: "m5 9 7-7 7 7" }),
+    path({ d: "M12 16V2" }),
     circle({
       cx: "12",
       cy: "21",
-      "r": "1",
+      r: "1",
     }),
   );
 };

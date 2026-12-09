@@ -5,14 +5,9 @@ import van from "vanjs-core";
 export const svgNamespace = "http://www.w3.org/2000/svg";
 
 // VanJS Lucide - LucideIcon
-export const LucideIcon = (
-  initialProps: Partial<SVGProps> = {},
-  ...children: ChildDom[]
-) => {
+export const LucideIcon = (initialProps: Partial<SVGProps> = {}, ...children: ChildDom[]) => {
   const { svg } = van.tags(svgNamespace);
-  const props = Object.fromEntries(
-    Object.entries(initialProps).filter(([_, val]) => val),
-  );
+  const props = Object.fromEntries(Object.entries(initialProps).filter(([, val]) => val));
   const defaultProps: Partial<SVGProps> = {
     xmlns: svgNamespace,
     viewBox: "0 0 24 24",

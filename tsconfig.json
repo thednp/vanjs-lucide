@@ -5,34 +5,22 @@
     "module": "ESNext",
     "lib": ["ES2020", "DOM", "DOM.Iterable"],
     "skipLibCheck": true,
-
     /* Bundler mode */
     "moduleResolution": "Bundler",
     "allowImportingTsExtensions": true,
     "resolveJsonModule": true,
     "isolatedModules": true,
     "noEmit": true,
-    "types": [
-      "vite/client",
-      "node",
-    ],
-
+    "types": ["vite-plus/client", "node"],
     /* Linting */
     "strict": true,
     "noUnusedLocals": true,
     "noUnusedParameters": true,
     "noFallthroughCasesInSwitch": true,
     "paths": {
-      "~/*": ["./src/*",],
-      "@/*": ["./demo/assets"],
+      "~/*": ["./src/*"]
     }
   },
-  "include": ["src", "src/icons", "demo", "vite-env.d.ts"],
-  "exclude": [
-    "node_modules",
-    "demo",
-    "coverage",
-    "dist",
-    "docs",
-  ]
+  "include": ["src", "vite-env.d.ts", "vite.config.ts"],
+  "exclude": ["node_modules", "coverage", "dist", "docs"]
 }

@@ -35,12 +35,12 @@ export const LocateFixed = (props: Partial<SVGProps> = {}) => {
     circle({
       cx: "12",
       cy: "12",
-      "r": "7",
+      r: "7",
     }),
     circle({
       cx: "12",
       cy: "12",
-      "r": "3",
+      r: "3",
     }),
   );
 };

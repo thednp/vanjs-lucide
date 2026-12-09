@@ -11,12 +11,12 @@ export const Voicemail = (props: Partial<SVGProps> = {}) => {
     circle({
       cx: "6",
       cy: "12",
-      "r": "4",
+      r: "4",
     }),
     circle({
       cx: "18",
       cy: "12",
-      "r": "4",
+      r: "4",
     }),
     line({
       x1: "6",

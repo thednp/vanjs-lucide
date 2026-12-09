@@ -8,8 +8,8 @@ export const XLineTop = (props: Partial<SVGProps> = {}) => {
 
   return LucideIcon(
     props,
-    path({ "d": "M18 4H6" }),
-    path({ "d": "M18 8 6 20" }),
-    path({ "d": "m6 8 12 12" }),
+    path({ d: "M18 4H6" }),
+    path({ d: "M18 8 6 20" }),
+    path({ d: "m6 8 12 12" }),
   );
 };

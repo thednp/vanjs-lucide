@@ -11,8 +11,8 @@ export const CreditCard = (props: Partial<SVGProps> = {}) => {
     rect({
       width: "20",
       height: "14",
-      "x": "2",
-      "y": "5",
+      x: "2",
+      y: "5",
       rx: "2",
     }),
     line({

@@ -11,7 +11,7 @@ export const CircleSmall = (props: Partial<SVGProps> = {}) => {
     circle({
       cx: "12",
       cy: "12",
-      "r": "6",
+      r: "6",
     }),
   );
 };

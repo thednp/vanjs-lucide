@@ -11,11 +11,11 @@ export const AlignVerticalSpaceAround = (props: Partial<SVGProps> = {}) => {
     rect({
       width: "10",
       height: "6",
-      "x": "7",
-      "y": "9",
+      x: "7",
+      y: "9",
       rx: "2",
     }),
-    path({ "d": "M22 20H2" }),
-    path({ "d": "M22 4H2" }),
+    path({ d: "M22 20H2" }),
+    path({ d: "M22 4H2" }),
   );
 };

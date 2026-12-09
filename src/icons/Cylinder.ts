@@ -14,6 +14,6 @@ export const Cylinder = (props: Partial<SVGProps> = {}) => {
       rx: "9",
       ry: "3",
     }),
-    path({ "d": "M3 5v14a9 3 0 0 0 18 0V5" }),
+    path({ d: "M3 5v14a9 3 0 0 0 18 0V5" }),
   );
 };

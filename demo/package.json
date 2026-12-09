@@ -1,41 +1,40 @@
 {
   "name": "vanjs-lucide-demo",
-  "private": true,
   "version": "0.0.0",
-  "type": "module",
+  "private": true,
   "author": "thednp",
+  "type": "module",
   "scripts": {
     "dev": "node server",
-    "build": "npm run build:client && npm run build:server",
-    "build:client": "NODE_ENV=production vite build --sourcemap=false --ssrManifest .vite/ssr-manifest.json --outDir dist/client --mode=production",
-    "build:server": "NODE_ENV=production vite build --sourcemap=false --ssr src/entry-server.ts --outDir dist/server --mode=production",
-    "generate": "npm run build:client && NODE_ENV=production vite build --sourcemap=false --ssrManifest .vite/ssr-manifest.json --outDir dist/static && npm run build:server && node prerender --mode=production",
-    "copy:docs": "cp -rf dist/static/* ../docs/",
-    "clear:docs_": "rm -r ../docs/*",
+    "build": "vpr build:client && vpr build:server",
+    "build:client": "NODE_ENV=production vp build --sourcemap=false --ssrManifest .vite/ssr-manifest.json --outDir dist/client --mode=production",
+    "build:server": "NODE_ENV=production vp build --sourcemap=false --ssr src/entry-server.ts --outDir dist/server --mode=production",
+    "generate": "vpr build:client && NODE_ENV=production vp build --sourcemap=false --ssrManifest .vite/ssr-manifest.json --outDir dist/static && vpr build:server && node prerender --mode=production",
+    "copy:docs": "cp -rf dist/static/. ../docs/",
     "start": "NODE_ENV=production node server",
-    "preview": "npm run generate && NODE_ENV=production STATIC=true node server --port 5173"
+    "preview": "vpr generate && NODE_ENV=production STATIC=true node server --port 5173"
   },
   "dependencies": {
-    "@tailwindcss/vite": "^4.3.3",
     "@tailwindcss/forms": "^0.5.11",
-    "@tailwindcss/postcss": "^4.3.3",
+    "@tailwindcss/postcss": "^4.3.5",
     "@tailwindcss/typography": "^0.5.20",
     "compression": "^1.8.2",
-    "express": "^5.2.1",
-    "mini-van-plate": "^0.6.3",
-    "postcss": "^8.5.28",
-    "postcss-nesting": "^14.0.1",
+    "express": "^5.3.0",
+    "mini-van-plate": "^0.6.4",
+    "postcss": "^8.5.34",
+    "postcss-nesting": "^14.0.3",
     "sirv": "^3.0.2",
-    "tailwindcss": "^4.3.3",
-    "vanjs-core": "^1.6.1",
-    "vanjs-ext": "^0.6.3",
-    "vite-plugin-vanjs": "^0.2.1"
+    "tailwindcss": "^4.3.5",
+    "vanjs-core": "^1.6.2",
+    "vanjs-ext": "^0.6.4",
+    "vite-plugin-vanjs": "^0.2.4"
   },
   "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
     "@types/express": "^5.0.6",
-    "@types/node": "^26.6.0",
-    "cross-env": "^10.1.0",
-    "typescript": "~7.0.2",
-    "vite": "^8.3.0"
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2",
+    "vite": "catalog:",
+    "vite-plus": "catalog:"
   }
 }

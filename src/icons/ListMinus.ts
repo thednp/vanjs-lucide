@@ -8,9 +8,9 @@ export const ListMinus = (props: Partial<SVGProps> = {}) => {
 
   return LucideIcon(
     props,
-    path({ "d": "M16 5H3" }),
-    path({ "d": "M11 12H3" }),
-    path({ "d": "M16 19H3" }),
-    path({ "d": "M21 12h-6" }),
+    path({ d: "M16 5H3" }),
+    path({ d: "M11 12H3" }),
+    path({ d: "M16 19H3" }),
+    path({ d: "M21 12h-6" }),
   );
 };

@@ -11,14 +11,14 @@ export const SquareScissors = (props: Partial<SVGProps> = {}) => {
     rect({
       width: "18",
       height: "18",
-      "x": "3",
-      "y": "3",
+      x: "3",
+      y: "3",
       rx: "2",
     }),
     circle({
       cx: "8.5",
       cy: "8.5",
-      "r": "1.5",
+      r: "1.5",
     }),
     line({
       x1: "9.56066",
@@ -35,7 +35,7 @@ export const SquareScissors = (props: Partial<SVGProps> = {}) => {
     circle({
       cx: "8.5",
       cy: "15.5",
-      "r": "1.5",
+      r: "1.5",
     }),
     line({
       x1: "9.56066",

@@ -8,12 +8,12 @@ export const Tv = (props: Partial<SVGProps> = {}) => {
 
   return LucideIcon(
     props,
-    path({ "d": "m17 2-5 5-5-5" }),
+    path({ d: "m17 2-5 5-5-5" }),
     rect({
       width: "20",
       height: "15",
-      "x": "2",
-      "y": "7",
+      x: "2",
+      y: "7",
       rx: "2",
     }),
   );

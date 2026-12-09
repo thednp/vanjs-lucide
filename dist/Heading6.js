@@ -1,0 +1,14 @@
+import van from "vanjs-core";
+import { n as svgNamespace, t as LucideIcon } from "./LucideIcon-CVuPrl55.js";
+// src/icons/Heading6.ts
+const Heading6 = (props = {}) => {
+	const { path, circle } = van.tags(svgNamespace);
+	return LucideIcon(props, path({ d: "M4 12h8" }), path({ d: "M4 18V6" }), path({ d: "M12 18V6" }), circle({
+		cx: "19",
+		cy: "16",
+		r: "2"
+	}), path({ d: "M20 10c-2 2-3 3.5-3 6" }));
+};
+export { Heading6 };
+
+//# sourceMappingURL=Heading6.js.map

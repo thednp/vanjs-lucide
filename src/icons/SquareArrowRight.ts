@@ -11,11 +11,11 @@ export const SquareArrowRight = (props: Partial<SVGProps> = {}) => {
     rect({
       width: "18",
       height: "18",
-      "x": "3",
-      "y": "3",
+      x: "3",
+      y: "3",
       rx: "2",
     }),
-    path({ "d": "M8 12h8" }),
-    path({ "d": "m12 16 4-4-4-4" }),
+    path({ d: "M8 12h8" }),
+    path({ d: "m12 16 4-4-4-4" }),
   );
 };

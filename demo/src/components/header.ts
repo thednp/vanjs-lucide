@@ -27,14 +27,10 @@ export default function Header() {
           {
             class:
               "text-neutral-600 hover:text-neutral-950 dark:text-neutral-400 dark:hover:text-neutral-100 font-semibold font-stretch-125% flex items-center gap-2",
-            href:
-              "https://github.com/thednp/vanjs-lucide/archive/refs/heads/master.zip",
+            href: "https://github.com/thednp/vanjs-lucide/archive/refs/heads/master.zip",
           },
           CloudDownload({ class: "h-6" }),
-          span(
-            { class: "sr-only sm:not-sr-only" },
-            "Download",
-          ),
+          span({ class: "sr-only sm:not-sr-only" }, "Download"),
         ),
       ),
       li(
@@ -46,10 +42,7 @@ export default function Header() {
             href: "https://github.com/thednp/vanjs-lucide/",
           },
           Github({ class: "h-6" }),
-          span(
-            { class: "sr-only sm:not-sr-only" },
-            "Github",
-          ),
+          span({ class: "sr-only sm:not-sr-only" }, "Github"),
         ),
       ),
     ),

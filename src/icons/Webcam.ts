@@ -11,14 +11,14 @@ export const Webcam = (props: Partial<SVGProps> = {}) => {
     circle({
       cx: "12",
       cy: "10",
-      "r": "8",
+      r: "8",
     }),
     circle({
       cx: "12",
       cy: "10",
-      "r": "3",
+      r: "3",
     }),
-    path({ "d": "M7 22h10" }),
-    path({ "d": "M12 22v-4" }),
+    path({ d: "M7 22h10" }),
+    path({ d: "M12 22v-4" }),
   );
 };

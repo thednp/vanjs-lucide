@@ -1,4 +1,4 @@
-import { defineConfig, type Plugin } from "vite";
+import { defineConfig } from "vite-plus";
 import path from "path";
 import vanjs from "vite-plugin-vanjs";
 import tailwind from "@tailwindcss/vite";

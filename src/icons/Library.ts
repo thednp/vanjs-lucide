@@ -8,9 +8,9 @@ export const Library = (props: Partial<SVGProps> = {}) => {
 
   return LucideIcon(
     props,
-    path({ "d": "m16 6 4 14" }),
-    path({ "d": "M12 6v14" }),
-    path({ "d": "M8 8v12" }),
-    path({ "d": "M4 4v16" }),
+    path({ d: "m16 6 4 14" }),
+    path({ d: "M12 6v14" }),
+    path({ d: "M8 8v12" }),
+    path({ d: "M4 4v16" }),
   );
 };

@@ -1,0 +1,10 @@
+import van from "vanjs-core";
+import { n as svgNamespace, t as LucideIcon } from "./LucideIcon-CVuPrl55.js";
+// src/icons/CloudUpload.ts
+const CloudUpload = (props = {}) => {
+	const { path } = van.tags(svgNamespace);
+	return LucideIcon(props, path({ d: "M12 13v8" }), path({ d: "M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242" }), path({ d: "m8 17 4-4 4 4" }));
+};
+export { CloudUpload };
+
+//# sourceMappingURL=CloudUpload.js.map

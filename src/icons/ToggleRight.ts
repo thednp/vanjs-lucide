@@ -11,13 +11,13 @@ export const ToggleRight = (props: Partial<SVGProps> = {}) => {
     circle({
       cx: "15",
       cy: "12",
-      "r": "3",
+      r: "3",
     }),
     rect({
       width: "20",
       height: "14",
-      "x": "2",
-      "y": "5",
+      x: "2",
+      y: "5",
       rx: "7",
     }),
   );

@@ -11,15 +11,15 @@ export const StretchHorizontal = (props: Partial<SVGProps> = {}) => {
     rect({
       width: "20",
       height: "6",
-      "x": "2",
-      "y": "4",
+      x: "2",
+      y: "4",
       rx: "2",
     }),
     rect({
       width: "20",
       height: "6",
-      "x": "2",
-      "y": "14",
+      x: "2",
+      y: "14",
       rx: "2",
     }),
   );

@@ -11,11 +11,11 @@ export const Smartphone = (props: Partial<SVGProps> = {}) => {
     rect({
       width: "14",
       height: "20",
-      "x": "5",
-      "y": "2",
+      x: "5",
+      y: "2",
       rx: "2",
       ry: "2",
     }),
-    path({ "d": "M12 18h.01" }),
+    path({ d: "M12 18h.01" }),
   );
 };

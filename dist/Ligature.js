@@ -1,0 +1,10 @@
+import van from "vanjs-core";
+import { n as svgNamespace, t as LucideIcon } from "./LucideIcon-CVuPrl55.js";
+// src/icons/Ligature.ts
+const Ligature = (props = {}) => {
+	const { path } = van.tags(svgNamespace);
+	return LucideIcon(props, path({ d: "M14 12h2v8" }), path({ d: "M14 20h4" }), path({ d: "M6 12h4" }), path({ d: "M6 20h4" }), path({ d: "M8 20V8a4 4 0 0 1 7.464-2" }));
+};
+export { Ligature };
+
+//# sourceMappingURL=Ligature.js.map

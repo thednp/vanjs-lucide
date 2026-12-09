@@ -11,8 +11,8 @@ export const CircleChevronRight = (props: Partial<SVGProps> = {}) => {
     circle({
       cx: "12",
       cy: "12",
-      "r": "10",
+      r: "10",
     }),
-    path({ "d": "m10 8 4 4-4 4" }),
+    path({ d: "m10 8 4 4-4 4" }),
   );
 };

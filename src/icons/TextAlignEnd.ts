@@ -8,8 +8,8 @@ export const TextAlignEnd = (props: Partial<SVGProps> = {}) => {
 
   return LucideIcon(
     props,
-    path({ "d": "M21 5H3" }),
-    path({ "d": "M21 12H9" }),
-    path({ "d": "M21 19H7" }),
+    path({ d: "M21 5H3" }),
+    path({ d: "M21 12H9" }),
+    path({ d: "M21 19H7" }),
   );
 };

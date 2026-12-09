@@ -8,8 +8,8 @@ export const ChartNoAxesColumnIncreasing = (props: Partial<SVGProps> = {}) => {
 
   return LucideIcon(
     props,
-    path({ "d": "M5 21v-6" }),
-    path({ "d": "M12 21V9" }),
-    path({ "d": "M19 21V3" }),
+    path({ d: "M5 21v-6" }),
+    path({ d: "M12 21V9" }),
+    path({ d: "M19 21V3" }),
   );
 };

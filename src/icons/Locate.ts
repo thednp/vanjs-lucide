@@ -35,7 +35,7 @@ export const Locate = (props: Partial<SVGProps> = {}) => {
     circle({
       cx: "12",
       cy: "12",
-      "r": "7",
+      r: "7",
     }),
   );
 };

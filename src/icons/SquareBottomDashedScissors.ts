@@ -38,14 +38,14 @@ export const SquareBottomDashedScissors = (props: Partial<SVGProps> = {}) => {
       x2: "15",
       y2: "21",
     }),
-    path({ "d": "M 3 5 A2 2 0 0 1 5 3" }),
-    path({ "d": "M 19 3 A2 2 0 0 1 21 5" }),
-    path({ "d": "M 5 21 A2 2 0 0 1 3 19" }),
-    path({ "d": "M 21 19 A2 2 0 0 1 19 21" }),
+    path({ d: "M 3 5 A2 2 0 0 1 5 3" }),
+    path({ d: "M 19 3 A2 2 0 0 1 21 5" }),
+    path({ d: "M 5 21 A2 2 0 0 1 3 19" }),
+    path({ d: "M 21 19 A2 2 0 0 1 19 21" }),
     circle({
       cx: "8.5",
       cy: "8.5",
-      "r": "1.5",
+      r: "1.5",
     }),
     line({
       x1: "9.56066",
@@ -62,7 +62,7 @@ export const SquareBottomDashedScissors = (props: Partial<SVGProps> = {}) => {
     circle({
       cx: "8.5",
       cy: "15.5",
-      "r": "1.5",
+      r: "1.5",
     }),
     line({
       x1: "9.56066",

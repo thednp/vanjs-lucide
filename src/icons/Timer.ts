@@ -23,7 +23,7 @@ export const Timer = (props: Partial<SVGProps> = {}) => {
     circle({
       cx: "12",
       cy: "14",
-      "r": "8",
+      r: "8",
     }),
   );
 };

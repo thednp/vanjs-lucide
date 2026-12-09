@@ -8,8 +8,8 @@ export const ChartNoAxesGantt = (props: Partial<SVGProps> = {}) => {
 
   return LucideIcon(
     props,
-    path({ "d": "M6 5h12" }),
-    path({ "d": "M4 12h10" }),
-    path({ "d": "M12 19h8" }),
+    path({ d: "M6 5h12" }),
+    path({ d: "M4 12h10" }),
+    path({ d: "M12 19h8" }),
   );
 };

@@ -8,8 +8,8 @@ export const Diff = (props: Partial<SVGProps> = {}) => {
 
   return LucideIcon(
     props,
-    path({ "d": "M12 3v14" }),
-    path({ "d": "M5 10h14" }),
-    path({ "d": "M5 21h14" }),
+    path({ d: "M12 3v14" }),
+    path({ d: "M5 10h14" }),
+    path({ d: "M5 21h14" }),
   );
 };

@@ -1,0 +1,10 @@
+import van from "vanjs-core";
+import { n as svgNamespace, t as LucideIcon } from "./LucideIcon-CVuPrl55.js";
+// src/icons/MailWarning.ts
+const MailWarning = (props = {}) => {
+	const { path } = van.tags(svgNamespace);
+	return LucideIcon(props, path({ d: "M22 10.5V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12c0 1.1.9 2 2 2h12.5" }), path({ d: "m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" }), path({ d: "M20 14v4" }), path({ d: "M20 22v.01" }));
+};
+export { MailWarning };
+
+//# sourceMappingURL=MailWarning.js.map

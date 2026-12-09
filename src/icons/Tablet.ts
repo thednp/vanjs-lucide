@@ -11,8 +11,8 @@ export const Tablet = (props: Partial<SVGProps> = {}) => {
     rect({
       width: "16",
       height: "20",
-      "x": "4",
-      "y": "2",
+      x: "4",
+      y: "2",
       rx: "2",
       ry: "2",
     }),

@@ -11,9 +11,9 @@ export const Laugh = (props: Partial<SVGProps> = {}) => {
     circle({
       cx: "12",
       cy: "12",
-      "r": "10",
+      r: "10",
     }),
-    path({ "d": "M18 13a6 6 0 0 1-6 5 6 6 0 0 1-6-5h12Z" }),
+    path({ d: "M18 13a6 6 0 0 1-6 5 6 6 0 0 1-6-5h12Z" }),
     line({
       x1: "9",
       x2: "9.01",

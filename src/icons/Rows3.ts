@@ -11,11 +11,11 @@ export const Rows3 = (props: Partial<SVGProps> = {}) => {
     rect({
       width: "18",
       height: "18",
-      "x": "3",
-      "y": "3",
+      x: "3",
+      y: "3",
       rx: "2",
     }),
-    path({ "d": "M21 9H3" }),
-    path({ "d": "M21 15H3" }),
+    path({ d: "M21 9H3" }),
+    path({ d: "M21 15H3" }),
   );
 };

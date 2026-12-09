@@ -11,7 +11,7 @@ export const Currency = (props: Partial<SVGProps> = {}) => {
     circle({
       cx: "12",
       cy: "12",
-      "r": "8",
+      r: "8",
     }),
     line({
       x1: "3",
